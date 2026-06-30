@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Feliz Cumple any</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="lluvia-corazones"></div>
+
+    <h1>🎂 Feliz Cumpleaños amor 🎂</h1>
+
+    <p>Recoge todos los corazones 💗</p>
+<h2 id="contador">come: 0 💗</h2>
+<p id="tiempo">Tiempo: 60 ⏳</p>
+ <p id="frase"></p>
+ <button id="boton-inicio" onclick="iniciarJuego()">
+    💖 Empezar sorpresa 💖
+</button>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+</audio>
+    <canvas id="juego" width="400" height="400"></canvas>
+    <div id="final" style="display:none;">
+
+    <h1>🎂 ¡FELIZ CUMPLEAÑOS, ADA! 💖</h1>
+    <img id="foto-final" src="foto.png">
+
+    <p>
+        espero que tengas un día lindo, y te la pases bien, gracias por compartir tiempo contigo y estar conmigo, tenerte junto a mí era como tener todo, hacías que olvidara todos mis problemas., siempre serás mi musa, mi motivo de hacer varias cosas, te amo any..<br>
+        REGRESEMOS ✨
+    </p>
+
+<button onclick="reiniciarJuego()">
+    💕 Jugar otra vez 💕
+</button>
+</div>
+<button onclick="mover('arriba')">⬆️</button><br>
+<button onclick="mover('izquierda')">⬅️</button>
+<button onclick="mover('abajo')">⬇️</button>
+<button onclick="mover('derecha')">➡️</button>
+   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script> 
+    <script src="script.js"></script>
+
+</body>
+
+</html>
